@@ -24,7 +24,7 @@ pipx install recon-patent
 ### Via GitHub
 
 ```bash
-pipx install git+https://github.com/anubhavaanand/recon.git
+pipx install recon-patent
 ```
 
 Ensure `~/.local/bin` is in your `PATH`.
@@ -44,8 +44,8 @@ pip install recon-patent
 ### From source
 
 ```bash
-git clone https://github.com/anubhavaanand/recon.git
-cd recon
+git clone https://github.com/anubhavaanand/code-white-recon.git
+cd code-white-recon
 pip install -e .
 ```
 
