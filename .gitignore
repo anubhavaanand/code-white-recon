@@ -25,3 +25,14 @@ RECON_PRD_v1.0.0.md
 tasks.md
 recon plan docs/
 AGENTS.md
+
+# AI tooling
+.gemini/
+.specify/
+GEMINI.md
+CLAUDE.md
+AGENTS.md
+plans/
+SPECIFICATION.md
+skills-lock.json
+.context/
