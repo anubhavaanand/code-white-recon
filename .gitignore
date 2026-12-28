@@ -36,3 +36,8 @@ plans/
 SPECIFICATION.md
 skills-lock.json
 .context/
+
+# AI agent memory
+.Jules/
+.openhands/
+.agent/
